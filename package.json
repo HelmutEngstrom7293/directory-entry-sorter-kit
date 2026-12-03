@@ -1,0 +1,17 @@
+{
+  "name": "directory-entry-sorter-kit",
+  "version": "0.1.0",
+  "description": "Reads a directory with readdir(..., { withFileTypes: true }) and returns a typed, sorted array of entries by name, size, or modification time.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
