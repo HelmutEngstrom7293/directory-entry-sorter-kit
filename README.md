@@ -48,3 +48,10 @@ them would require a `stat` per entry and would make the sort depend on the
 target's metadata, which can change between listing and sorting. If you need
 the target's size, resolve the link yourself before calling
 `sortDirectoryEntries`.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
